@@ -6,8 +6,9 @@
 "use strict";
 
 (() => {
-    const API_HOST = window.location.hostname === "localhost" ? "localhost" : "127.0.0.1";
-    const API_BASE = `http://${API_HOST}:8080`;
+    // Endereço público do backend hospedado no Render.
+    const API_BASE = "https://vestisexpress-online.onrender.com";
+
     const CHAVE_CONTA = "vestisConta";
 
     function obterConta() {
