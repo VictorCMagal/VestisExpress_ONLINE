@@ -5783,6 +5783,7 @@ input, select, textarea {
 .pagina-inicial .inicio-flutuante-etapas {
     bottom: 12%;
     left: -20px;
+    transform: translateY(32px);
 }
 .pagina-inicial .etapas-icone {
     display: grid;
