@@ -8,9 +8,8 @@
 
 (() => {
 
-    // Endereço da API responsável pela autenticação.
-    const API_HOST = window.location.hostname === "localhost" ? "localhost" : "127.0.0.1";
-    const API_LOGIN = `http://${API_HOST}:8080/accs/login`;
+    // Endereço da API responsável pela autenticação no Render.
+    const API_LOGIN = "https://vestisexpress-online.onrender.com/accs/login";
 
     // Identifica os formulários existentes na página.
     const formularioEmpresa = document.querySelector(
