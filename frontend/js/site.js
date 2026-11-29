@@ -136,10 +136,10 @@ function iniciarCarregamento() {
             evento.preventDefault();
             try {
                 const apiHost = window.location.hostname === "localhost" ? "localhost" : "127.0.0.1";
-                await fetch(`http://${apiHost}:8080/accs/logout`, {
-                    method: "POST",
-                    credentials: "include"
-                });
+                await fetch("https://vestisexpress-online.onrender.com/accs/logout", {
+             method: "POST",
+             credentials: "include"
+         });
             } catch (erro) {
                 console.warn("Não foi possível confirmar o encerramento da sessão no servidor:", erro);
             } finally {
