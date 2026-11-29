@@ -133,13 +133,13 @@ function iniciarCarregamento() {
 
         const linkSair = link.matches('.menu-rodape a[href="login.html"]');
         if (linkSair) {
-            evento.preventDefault();
-            try {
-                const apiHost = window.location.hostname === "localhost" ? "localhost" : "127.0.0.1";
-                await fetch("https://vestisexpress-online.onrender.com/accs/logout", {
-             method: "POST",
-             credentials: "include"
-         });
+       evento.preventDefault();
+       try {
+        // Encerra a sessão no backend hospedado no Render.
+        await fetch("https://vestisexpress-online.onrender.com/accs/logout", {
+            method: "POST",
+            credentials: "include"
+        });
             } catch (erro) {
                 console.warn("Não foi possível confirmar o encerramento da sessão no servidor:", erro);
             } finally {
