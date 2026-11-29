@@ -14,9 +14,8 @@
 (function () {
     "use strict";
 
-    // Mesma estratégia de endereço usada por login.js e perfil.js.
-    var API_HOST = window.location.hostname === "localhost" ? "localhost" : "127.0.0.1";
-    var API_BASE = "http://" + API_HOST + ":8080";
+    // Endereço público do backend hospedado no Render.
+    var API_BASE = "https://vestisexpress-online.onrender.com";
 
     // Somente para validação visual no navegador; a API valida novamente.
     var DIAS_VALIDOS = [30, 90, 180, 360];
