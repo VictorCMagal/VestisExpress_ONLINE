@@ -286,11 +286,12 @@ const api = window.VestisPedidosAPI;
             indicadores.entregues.textContent = dados.entregues ?? 0;
         }
 
-        // Conta pedidos com uma descrição de ocorrência preenchida.
+        // Usa o mesmo critério da página Pedidos: somente o status atual.
+        // A descrição antiga da ocorrência pode permanecer no histórico do pedido,
+        // mas não deve manter o indicador ativo após a mudança de status.
         if (indicadores.ocorrencias) {
             indicadores.ocorrencias.textContent = pedidosDashboard.filter(
-                pedido => String(pedido.ocorrencia ?? "").trim().length > 0
-                    || String(pedido.card ?? "").toLocaleUpperCase("pt-BR").includes("OCORRÊNCIA")
+                pedido => api.obterStatus(pedido).chave === "com-ocorrencia"
             ).length;
         }
     }
