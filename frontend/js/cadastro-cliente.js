@@ -50,7 +50,7 @@
         if (botaoEnviar) botaoEnviar.disabled = true;
 
         try {
-            const resposta = await fetch("http://localhost:8080/accs", {
+            const resposta = await fetch("https://vestisexpress-online.onrender.com/accs", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
